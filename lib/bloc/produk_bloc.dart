@@ -38,7 +38,7 @@ class ProdukBloc {
       'harga': produk.hargaProduk.toString(),
     };
 
-    final response = await Api().put(apiUrl, body);
+    final response = await Api().post(apiUrl, body);
     final jsonObj = json.decode(response.body) as Map<String, dynamic>;
     return jsonObj['status'] == true;
   }

@@ -66,7 +66,7 @@ class WarningDialog extends StatelessWidget {
           const SizedBox(height: 24.0),
           Align(
             alignment: Alignment.bottomRight,
-            child: OutlinedButton(
+            child: ElevatedButton(
               onPressed: () {
                 Navigator.of(context).pop();
                 okClick?.call();

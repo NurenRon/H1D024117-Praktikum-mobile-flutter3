@@ -22,7 +22,7 @@ class ApiUrl {
   static String get createProduk => '$baseUrl/produk';
 
   static String updateProduk(int id) {
-    return '$baseUrl/produk/$id';
+    return '$baseUrl/produk/$id/update';
   }
 
   static String showProduk(int id) {
